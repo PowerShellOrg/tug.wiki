@@ -53,5 +53,12 @@ Using the README, you can adjust the final settings and then you can launch the 
 ```
 
 ## Updates and Configuration Files
-The first time that you install the Tug Server using this PowerShell Module, it will install a number of initial configuration and script files as *samples* that will provide a fully functional DSC Server.  This sample files include the following files:
-* 
+The first time that you install the Tug Server using this PowerShell Module, it will install a number of initial configuration and script files as *samples* that will provide a fully functional DSC Server.  The sample files include the following files:
+* `appsettings.json`
+* `nlog.config`
+* `BasicTugCmdlets.ps1`
+* `README.md`
+
+When you do an update to later versions, the installer will check to see if your initial files already exist, and if they differ (i.e. you have made local modifications, or the later versions have been updated), it will install them into a `samples` sub-directory.  This ensures that your local modifications will not be overwritten.
+
+You can choose to review and compare the differing versions in the sample folder against your running configuration and decide what pieces to pull in.
