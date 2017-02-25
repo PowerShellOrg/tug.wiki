@@ -1,4 +1,4 @@
-We maintain a pre-configured bundle known as `Tug.Server-ps5` that includes the Tug Server with the PowerShell v5 DSC Handler.  Normally this bundle is installed directly from the PowerShell Gallery (TODO: Not Yet), but you can install pre-release builds from a [custom NuGet feed](https://www.myget.org/gallery/tug).
+We maintain a pre-configured bundle known as `Tug.Server-ps5` that includes the Tug Server with the PowerShell v5 DSC Handler.  Normally this bundle would be installed directly from the PowerShell Gallery (TODO: Not Yet), but you can install pre-release builds from a [custom NuGet feed](https://www.myget.org/gallery/tug).
 
 ## Step 1:  Register the Pre-release Tug NuGet Feed
 ```PowerShell
