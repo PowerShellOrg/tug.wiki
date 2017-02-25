@@ -1,0 +1,3 @@
+Welcome to the Tug wiki!
+
+Please use the navigation menu to the right...
