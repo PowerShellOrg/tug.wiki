@@ -1,5 +1,7 @@
 [[Design Overview]]
 
+[[PowerShell v5 Handler]]
+
 [[Authentication]]
 
 [[Standards and References]]
