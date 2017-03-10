@@ -6,4 +6,6 @@
 
 [[Standards and References]]
 
+[[Registration Key Authorization]]
+
 [[HOWTO:  Deploy Prerelease Tug Server & PS5 Bundle]]
